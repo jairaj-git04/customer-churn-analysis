@@ -1,0 +1,22 @@
+customerid,customer_name,country,state,gender,dob,subscription_start_date,renewal_date,cancellation_date,cancellation_reason,channel,plan_type,contract_type,monthly_charges,cltv,churn_score,churned,risk_tier,complaints,escalated,avg_csat,last_complaint_date,last_csat,status,tenure_days,tenure_months,revenue_to_date,lost_monthly_revenue,age,age_group
+0002-ORFBO,Keshav,India,Maharashtra,Male,1982-04-12,2021-03-15,2025-03-15,,,Referral,Standard,Annual,13.99,627,12,0,Low,0,0,,,,Active,1752,57.6,805.21,0.0,43,40-49
+0003-MKNFE,Raghav,India,Karnataka,Male,1995-11-23,2020-08-01,2024-08-01,2024-09-10,Switched to competitor,Paid,Premium,Annual,12.99,1150,91,1,High,2,1,35.0,2024-08-28,10.0,Churned,1501,49.3,640.54,12.99,30,30-39
+0004-TLHLJ,Lalita,India,Delhi,Female,1978-02-15,2022-11-20,2025-11-20,,,Organic,Basic,Monthly,6.99,210,34,0,Low,0,0,,,,Active,1137,37.4,261.09,0.0,47,40-49
+0011-IGKFF,Mohan,India,Nagaland,Male,2001-08-30,2019-05-10,2025-05-10,,,Paid,Premium,Annual,22.99,1725,8,0,Low,0,0,,,,Active,2427,79.7,1833.01,0.0,24,Under 30
+0013-EXCHZ,Mira,India,Delhi,Female,1990-05-05,2023-01-05,2024-01-05,2024-02-28,Too expensive,Referral,Standard,Monthly,13.99,195,88,1,High,1,1,20.0,2024-01-20,20.0,Churned,419,13.8,192.57,13.99,35,30-39
+0013-MHZWF,Durga,India,Delhi,Female,1988-12-10,2022-06-18,2025-06-18,,,Paid,Standard,Annual,17.99,720,22,0,Low,1,0,90.0,2025-03-18,90.0,Active,1292,42.4,763.57,0.0,37,30-39
+0013-SMEOE,Mina,India,Meghalaya,Female,1976-09-21,2021-09-30,2024-09-30,2024-11-15,Not enough content,Referral,Basic,Monthly,8.99,230,79,1,High,1,0,30.0,2024-11-01,30.0,Churned,1142,37.5,337.27,8.99,49,40-49
+0014-BMAQU,Madan,India,Rajasthan,Male,1999-03-14,2020-02-14,2025-02-14,,,Organic,Premium,Annual,22.99,1840,5,0,Low,0,0,,,,Active,2147,70.5,1621.54,0.0,26,Under 30
+0015-UOCOJ,Maya,Nepal,Kathmandu,Female,1985-07-07,2023-07-22,2024-07-22,,,Organic,Standard,Monthly,13.99,240,34,0,Low,0,0,,,,Active,893,29.3,410.42,0.0,40,40-49
+0016-QLJIS,Arjun,Nepal,Kathmandu,Male,1993-10-29,2022-04-03,2025-04-03,,,Organic,Basic,Annual,6.99,335,41,0,Low,0,0,,,,Active,1368,44.9,314.14,0.0,32,30-39
+0017-DINOC,Shiva,India,Maharashtra,Male,1997-01-22,2021-12-01,2025-12-01,,,Organic,Premium,Annual,22.99,1610,14,0,Low,0,0,,,,Active,1491,49.0,1126.09,0.0,28,Under 30
+0017-IUDMW,Rangadevi,India,Karnataka,Female,1981-06-18,2023-03-17,2024-03-17,2024-05-01,Poor streaming quality,Referral,Standard,Monthly,7.99,270,83,1,High,1,1,25.0,2024-04-10,25.0,Churned,411,13.5,107.88,7.99,44,40-49
+0018-NYROU,Chitra,India,Telangana,Female,2004-12-01,2020-10-09,2025-10-09,,,Organic,Standard,Annual,13.99,980,19,0,Low,0,0,,,,Active,1909,62.7,877.36,0.0,21,Under 30
+0019-EFAEP,Raju,India,Meghalaya,Female,1992-04-25,2022-08-25,2024-08-25,2024-10-31,Switched to competitor,Referral,Basic,Monthly,12.99,160,76,1,High,1,1,30.0,2024-09-27,30.0,Churned,798,26.2,340.54,12.99,33,30-39
+0019-GFNTW,Madhav,India,Uttar Pradesh,Male,1979-11-11,2019-11-11,2025-11-11,,,Paid,Premium,Annual,92.99,2185,3,0,Low,0,0,,,,Active,2242,73.7,6849.0,0.0,46,40-49
+0020-INWCK,Parvati,India,Delhi,Female,1986-02-28,2023-05-06,2025-05-06,,,Organic,Standard,Monthly,13.99,640,58,0,Medium,0,0,,,,Active,970,31.9,445.8,0.0,39,30-39
+0020-JDNXP,Rikim,India,Meghalaya,Female,1994-08-19,2022-01-19,2024-01-19,,,Organic,Premium,Annual,20.99,550,62,0,Medium,0,0,,,,Active,1442,47.4,994.34,0.0,31,30-39
+0021-IKXGC,Vishakha,India,Rajasthan,Female,2000-09-02,2021-07-07,2025-07-07,,,Paid,Standard,Annual,13.99,840,27,0,Low,0,0,,,,Active,1638,53.8,752.81,0.0,25,Under 30
+0022-TCJCI,Raghvendra,India,Telangana,Male,1983-12-30,2023-09-14,2024-09-14,2024-09-14,Forgot to cancel trial,Referral,Basic,Monthly,16.99,42,99,1,High,2,1,50.0,2024-09-14,90.0,Churned,366,12.0,204.28,16.99,42,40-49
+0023-HGHWL,Rishabh,India,Uttar Pradesh,Male,1991-05-14,2020-06-23,2025-06-23,,,Organic,Premium,Annual,22.99,1955,7,0,Low,0,0,,,,Active,2017,66.3,1523.35,0.0,34,30-39
+0023-UYUPN,Sudevi,India,Maharashtra,Female,1977-10-06,2022-12-31,2025-12-31,,,Paid,Standard,Monthly,13.99,790,47,0,Low,0,0,,,,Active,1096,36.0,503.71,0.0,48,40-49
